@@ -4,28 +4,28 @@ window.WORKS_DATA = {
       "id": "brand",
       "title": "品牌设计",
       "href": "brand.html",
-      "cover": "media/works/asset_001.jpg",
+      "cover": "work/brand/shuihu/首页.jpg",
       "description": "三个品牌项目，进入后查看完整视觉系统与应用延展。"
     },
     {
       "id": "poster",
       "title": "海报设计",
       "href": "poster.html",
-      "cover": "media/works/asset_002.gif",
+      "cover": "work/post/beautiful/_2_iteration_1.gif",
       "description": "按系列与主题组织的海报、动态视觉与平面实验。"
     },
     {
       "id": "identity",
       "title": "标志与字体设计",
       "href": "logo.html",
-      "cover": "media/works/asset_003.png",
+      "cover": "work/logo-and-fonts/logo/1-23.png",
       "description": "标志方案与字体设计作品，按类型集中展示。"
     },
     {
       "id": "video",
       "title": "视频作品",
       "href": "video.html",
-      "cover": "media/works/asset_004.mp4",
+      "cover": "work/video/1 (2).mp4",
       "description": "动态影像、城市短片与新媒体视频作品。"
     }
   ],
@@ -34,7 +34,7 @@ window.WORKS_DATA = {
       "id": "zaoxiang",
       "title": "早巷",
       "href": "brand-zaoxiang.html",
-      "cover": "media/works/asset_005.png",
+      "cover": "work/brand/morning/1.png",
       "description": "品牌视觉与应用延展展示。",
       "sections": [
         {
@@ -42,82 +42,82 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_005.png",
+              "path": "work/brand/morning/1.png",
               "title": "1"
             },
             {
               "type": "image",
-              "path": "media/works/asset_006.png",
+              "path": "work/brand/morning/2.png",
               "title": "2"
             },
             {
               "type": "image",
-              "path": "media/works/asset_007.png",
+              "path": "work/brand/morning/3.png",
               "title": "3"
             },
             {
               "type": "image",
-              "path": "media/works/asset_008.png",
+              "path": "work/brand/morning/4.png",
               "title": "4"
             },
             {
               "type": "image",
-              "path": "media/works/asset_009.png",
+              "path": "work/brand/morning/5.png",
               "title": "5"
             },
             {
               "type": "image",
-              "path": "media/works/asset_010.png",
+              "path": "work/brand/morning/6.png",
               "title": "6"
             },
             {
               "type": "image",
-              "path": "media/works/asset_011.png",
+              "path": "work/brand/morning/7.png",
               "title": "7"
             },
             {
               "type": "image",
-              "path": "media/works/asset_012.png",
+              "path": "work/brand/morning/8.png",
               "title": "8"
             },
             {
               "type": "image",
-              "path": "media/works/asset_013.jpg",
+              "path": "work/brand/morning/9-03.jpg",
               "title": "9-03"
             },
             {
               "type": "image",
-              "path": "media/works/asset_014.jpg",
+              "path": "work/brand/morning/10-07.jpg",
               "title": "10-07"
             },
             {
               "type": "image",
-              "path": "media/works/asset_015.jpg",
+              "path": "work/brand/morning/11-05.jpg",
               "title": "11-05"
             },
             {
               "type": "image",
-              "path": "media/works/asset_016.png",
+              "path": "work/brand/morning/12.png",
               "title": "12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_017.png",
+              "path": "work/brand/morning/13.png",
               "title": "13"
             },
             {
               "type": "image",
-              "path": "media/works/asset_018.png",
+              "path": "work/brand/morning/14.png",
               "title": "14"
             },
             {
               "type": "image",
-              "path": "media/works/asset_019.png",
+              "path": "work/brand/morning/15.png",
               "title": "15"
             },
             {
               "type": "image",
-              "path": "media/works/asset_020.jpg",
+              "path": "work/brand/morning/16.jpg",
               "title": "16"
             }
           ]
@@ -128,7 +128,7 @@ window.WORKS_DATA = {
       "id": "shuihu",
       "title": "水浒好汉城品牌设计",
       "href": "brand-shuihu.html",
-      "cover": "media/works/asset_001.jpg",
+      "cover": "work/brand/shuihu/首页.jpg",
       "description": "大型文旅品牌视觉系统、IP、导视、包装与衍生应用。",
       "sections": [
         {
@@ -136,7 +136,7 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_001.jpg",
+              "path": "work/brand/shuihu/首页.jpg",
               "title": "首页"
             }
           ]
@@ -146,27 +146,27 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_021.png",
+              "path": "work/brand/shuihu/标志/标志.png",
               "title": "标志"
             },
             {
               "type": "image",
-              "path": "media/works/asset_022.png",
+              "path": "work/brand/shuihu/标志/标准制图.png",
               "title": "标准制图"
             },
             {
               "type": "image",
-              "path": "media/works/asset_023.png",
+              "path": "work/brand/shuihu/标志/墨稿及反白稿.png",
               "title": "墨稿及反白稿"
             },
             {
               "type": "image",
-              "path": "media/works/asset_024.png",
+              "path": "work/brand/shuihu/标志/logo标准制图.png",
               "title": "logo标准制图"
             },
             {
               "type": "video",
-              "path": "media/works/asset_025.mp4",
+              "path": "work/brand/shuihu/标志/logo动态.mp4",
               "title": "logo动态"
             }
           ]
@@ -176,12 +176,12 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_026.png",
+              "path": "work/brand/shuihu/标准色/标准色辅助色-09-09.png",
               "title": "标准色辅助色-09-09"
             },
             {
               "type": "image",
-              "path": "media/works/asset_027.png",
+              "path": "work/brand/shuihu/标准色/辅助色-13.png",
               "title": "辅助色-13"
             }
           ]
@@ -191,37 +191,37 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_028.jpg",
+              "path": "work/brand/shuihu/IP/单体3d.jpg",
               "title": "单体3d"
             },
             {
               "type": "image",
-              "path": "media/works/asset_029.png",
+              "path": "work/brand/shuihu/IP/动作.png",
               "title": "动作"
             },
             {
               "type": "image",
-              "path": "media/works/asset_030.png",
+              "path": "work/brand/shuihu/IP/人物表情.png",
               "title": "人物表情"
             },
             {
               "type": "image",
-              "path": "media/works/asset_031.jpg",
+              "path": "work/brand/shuihu/IP/微信图片_20260324183110_283_1.jpg",
               "title": "微信图片_20260324183110_283_1"
             },
             {
               "type": "image",
-              "path": "media/works/asset_032.jpg",
+              "path": "work/brand/shuihu/IP/线稿.jpg",
               "title": "线稿"
             },
             {
               "type": "image",
-              "path": "media/works/asset_033.png",
+              "path": "work/brand/shuihu/IP/展示_画板 1.png",
               "title": "展示_画板 1"
             },
             {
               "type": "image",
-              "path": "media/works/asset_034.png",
+              "path": "work/brand/shuihu/IP/Image 1.png",
               "title": "Image 1"
             }
           ]
@@ -231,22 +231,22 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_035.jpg",
+              "path": "work/brand/shuihu/辅助图形/图案-08.jpg",
               "title": "图案-08"
             },
             {
               "type": "image",
-              "path": "media/works/asset_036.jpg",
+              "path": "work/brand/shuihu/辅助图形/图案-10.jpg",
               "title": "图案-10"
             },
             {
               "type": "image",
-              "path": "media/works/asset_037.jpg",
+              "path": "work/brand/shuihu/辅助图形/图案-11.jpg",
               "title": "图案-11"
             },
             {
               "type": "image",
-              "path": "media/works/asset_038.jpg",
+              "path": "work/brand/shuihu/辅助图形/图案-12.jpg",
               "title": "图案-12"
             }
           ]
@@ -256,117 +256,117 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_039.jpg",
+              "path": "work/brand/shuihu/导视系统/1.jpg",
               "title": "1"
             },
             {
               "type": "image",
-              "path": "media/works/asset_040.png",
+              "path": "work/brand/shuihu/导视系统/1.png",
               "title": "1"
             },
             {
               "type": "image",
-              "path": "media/works/asset_041.png",
+              "path": "work/brand/shuihu/导视系统/2-12.png",
               "title": "2-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_042.jpg",
+              "path": "work/brand/shuihu/导视系统/2.jpg",
               "title": "2"
             },
             {
               "type": "image",
-              "path": "media/works/asset_043.png",
+              "path": "work/brand/shuihu/导视系统/2.png",
               "title": "2"
             },
             {
               "type": "image",
-              "path": "media/works/asset_044.png",
+              "path": "work/brand/shuihu/导视系统/3-12.png",
               "title": "3-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_045.jpg",
+              "path": "work/brand/shuihu/导视系统/3.jpg",
               "title": "3"
             },
             {
               "type": "image",
-              "path": "media/works/asset_046.png",
+              "path": "work/brand/shuihu/导视系统/4-12.png",
               "title": "4-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_047.jpg",
+              "path": "work/brand/shuihu/导视系统/4.jpg",
               "title": "4"
             },
             {
               "type": "image",
-              "path": "media/works/asset_048.png",
+              "path": "work/brand/shuihu/导视系统/4.png",
               "title": "4"
             },
             {
               "type": "image",
-              "path": "media/works/asset_049.png",
+              "path": "work/brand/shuihu/导视系统/5-12.png",
               "title": "5-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_050.jpg",
+              "path": "work/brand/shuihu/导视系统/5.jpg",
               "title": "5"
             },
             {
               "type": "image",
-              "path": "media/works/asset_051.png",
+              "path": "work/brand/shuihu/导视系统/5.png",
               "title": "5"
             },
             {
               "type": "image",
-              "path": "media/works/asset_052.png",
+              "path": "work/brand/shuihu/导视系统/6-12.png",
               "title": "6-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_053.jpg",
+              "path": "work/brand/shuihu/导视系统/6.jpg",
               "title": "6"
             },
             {
               "type": "image",
-              "path": "media/works/asset_054.png",
+              "path": "work/brand/shuihu/导视系统/7-12.png",
               "title": "7-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_055.jpg",
+              "path": "work/brand/shuihu/导视系统/7.jpg",
               "title": "7"
             },
             {
               "type": "image",
-              "path": "media/works/asset_056.png",
+              "path": "work/brand/shuihu/导视系统/8-12.png",
               "title": "8-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_057.jpg",
+              "path": "work/brand/shuihu/导视系统/8.jpg",
               "title": "8"
             },
             {
               "type": "image",
-              "path": "media/works/asset_058.png",
+              "path": "work/brand/shuihu/导视系统/9-12.png",
               "title": "9-12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_059.jpg",
+              "path": "work/brand/shuihu/导视系统/地图-01.jpg",
               "title": "地图-01"
             },
             {
               "type": "image",
-              "path": "media/works/asset_060.png",
+              "path": "work/brand/shuihu/导视系统/图标-02.png",
               "title": "图标-02"
             },
             {
               "type": "image",
-              "path": "media/works/asset_061.jpg",
+              "path": "work/brand/shuihu/导视系统/Image 25.jpg",
               "title": "Image 25"
             }
           ]
@@ -376,87 +376,87 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_062.png",
+              "path": "work/brand/shuihu/产品包装/黄安驴肉/包装手提袋.png",
               "title": "包装手提袋"
             },
             {
               "type": "image",
-              "path": "media/works/asset_063.png",
+              "path": "work/brand/shuihu/产品包装/黄安驴肉/袋装食品包装三款样机效果图.png",
               "title": "袋装食品包装三款样机效果图"
             },
             {
               "type": "image",
-              "path": "media/works/asset_064.jpg",
+              "path": "work/brand/shuihu/产品包装/黄安驴肉/盒子修正.jpg",
               "title": "盒子修正"
             },
             {
               "type": "image",
-              "path": "media/works/asset_065.jpg",
+              "path": "work/brand/shuihu/产品包装/黄安驴肉/碗形包装三款样机效果图.jpg",
               "title": "碗形包装三款样机效果图"
             },
             {
               "type": "image",
-              "path": "media/works/asset_066.png",
+              "path": "work/brand/shuihu/产品包装/黄安驴肉/组合.png",
               "title": "组合"
             },
             {
               "type": "image",
-              "path": "media/works/asset_067.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (2)/酒21.png",
               "title": "酒21"
             },
             {
               "type": "image",
-              "path": "media/works/asset_068.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (2)/酒22.png",
               "title": "酒22"
             },
             {
               "type": "image",
-              "path": "media/works/asset_069.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (2)/酒23.png",
               "title": "酒23"
             },
             {
               "type": "image",
-              "path": "media/works/asset_070.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (3)/酒31.png",
               "title": "酒31"
             },
             {
               "type": "image",
-              "path": "media/works/asset_071.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (3)/酒32.png",
               "title": "酒32"
             },
             {
               "type": "image",
-              "path": "media/works/asset_072.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (3)/酒33.png",
               "title": "酒33"
             },
             {
               "type": "image",
-              "path": "media/works/asset_073.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (4)/酒41.png",
               "title": "酒41"
             },
             {
               "type": "image",
-              "path": "media/works/asset_074.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (4)/酒42.png",
               "title": "酒42"
             },
             {
               "type": "image",
-              "path": "media/works/asset_075.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装 (4)/酒43.png",
               "title": "酒43"
             },
             {
               "type": "image",
-              "path": "media/works/asset_076.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装（1）/酒11.png",
               "title": "酒11"
             },
             {
               "type": "image",
-              "path": "media/works/asset_077.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装（1）/酒12.png",
               "title": "酒12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_078.png",
+              "path": "work/brand/shuihu/产品包装/水浒酒/包装（1）/酒13.png",
               "title": "酒13"
             }
           ]
@@ -466,17 +466,17 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_079.jpg",
+              "path": "work/brand/shuihu/海报/3.jpg",
               "title": "3"
             },
             {
               "type": "image",
-              "path": "media/works/asset_080.jpg",
+              "path": "work/brand/shuihu/海报/宣传海报1.jpg",
               "title": "宣传海报1"
             },
             {
               "type": "image",
-              "path": "media/works/asset_081.jpg",
+              "path": "work/brand/shuihu/海报/宣传海报2.jpg",
               "title": "宣传海报2"
             }
           ]
@@ -486,52 +486,52 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_082.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (1).png",
               "title": "1 (1)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_083.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (2).png",
               "title": "1 (2)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_084.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (3).png",
               "title": "1 (3)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_085.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (4).png",
               "title": "1 (4)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_086.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (5).png",
               "title": "1 (5)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_087.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (6).png",
               "title": "1 (6)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_088.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (7).png",
               "title": "1 (7)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_089.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (8).png",
               "title": "1 (8)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_090.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (9).png",
               "title": "1 (9)"
             },
             {
               "type": "image",
-              "path": "media/works/asset_091.png",
+              "path": "work/brand/shuihu/衍生品展示/1 (10).png",
               "title": "1 (10)"
             }
           ]
@@ -542,7 +542,7 @@ window.WORKS_DATA = {
       "id": "jianguo",
       "title": "简果",
       "href": "brand-jianguo.html",
-      "cover": "media/works/asset_092.jpg",
+      "cover": "work/brand/fruit/1.jpg",
       "description": "品牌形象、包装视觉与系列应用展示。",
       "sections": [
         {
@@ -550,122 +550,122 @@ window.WORKS_DATA = {
           "items": [
             {
               "type": "image",
-              "path": "media/works/asset_092.jpg",
+              "path": "work/brand/fruit/1.jpg",
               "title": "1"
             },
             {
               "type": "image",
-              "path": "media/works/asset_093.jpg",
+              "path": "work/brand/fruit/2.jpg",
               "title": "2"
             },
             {
               "type": "image",
-              "path": "media/works/asset_094.jpg",
+              "path": "work/brand/fruit/3.jpg",
               "title": "3"
             },
             {
               "type": "image",
-              "path": "media/works/asset_095.jpg",
+              "path": "work/brand/fruit/4.jpg",
               "title": "4"
             },
             {
               "type": "image",
-              "path": "media/works/asset_096.jpg",
+              "path": "work/brand/fruit/5.jpg",
               "title": "5"
             },
             {
               "type": "image",
-              "path": "media/works/asset_097.jpg",
+              "path": "work/brand/fruit/6.jpg",
               "title": "6"
             },
             {
               "type": "image",
-              "path": "media/works/asset_098.jpg",
+              "path": "work/brand/fruit/7.jpg",
               "title": "7"
             },
             {
               "type": "image",
-              "path": "media/works/asset_099.jpg",
+              "path": "work/brand/fruit/8.jpg",
               "title": "8"
             },
             {
               "type": "image",
-              "path": "media/works/asset_100.jpg",
+              "path": "work/brand/fruit/9.jpg",
               "title": "9"
             },
             {
               "type": "image",
-              "path": "media/works/asset_101.png",
+              "path": "work/brand/fruit/10.png",
               "title": "10"
             },
             {
               "type": "image",
-              "path": "media/works/asset_102.png",
+              "path": "work/brand/fruit/11.png",
               "title": "11"
             },
             {
               "type": "image",
-              "path": "media/works/asset_103.png",
+              "path": "work/brand/fruit/12.png",
               "title": "12"
             },
             {
               "type": "image",
-              "path": "media/works/asset_104.jpg",
+              "path": "work/brand/fruit/13.jpg",
               "title": "13"
             },
             {
               "type": "image",
-              "path": "media/works/asset_105.jpg",
+              "path": "work/brand/fruit/14.jpg",
               "title": "14"
             },
             {
               "type": "image",
-              "path": "media/works/asset_106.jpg",
+              "path": "work/brand/fruit/15.jpg",
               "title": "15"
             },
             {
               "type": "image",
-              "path": "media/works/asset_107.jpg",
+              "path": "work/brand/fruit/16.jpg",
               "title": "16"
             },
             {
               "type": "image",
-              "path": "media/works/asset_108.jpg",
+              "path": "work/brand/fruit/17.jpg",
               "title": "17"
             },
             {
               "type": "image",
-              "path": "media/works/asset_109.jpg",
+              "path": "work/brand/fruit/18.jpg",
               "title": "18"
             },
             {
               "type": "image",
-              "path": "media/works/asset_110.jpg",
+              "path": "work/brand/fruit/19.jpg",
               "title": "19"
             },
             {
               "type": "image",
-              "path": "media/works/asset_111.jpg",
+              "path": "work/brand/fruit/20.jpg",
               "title": "20"
             },
             {
               "type": "image",
-              "path": "media/works/asset_112.jpg",
+              "path": "work/brand/fruit/21.jpg",
               "title": "21"
             },
             {
               "type": "image",
-              "path": "media/works/asset_113.jpg",
+              "path": "work/brand/fruit/22.jpg",
               "title": "22"
             },
             {
               "type": "image",
-              "path": "media/works/asset_114.jpg",
+              "path": "work/brand/fruit/23.jpg",
               "title": "23"
             },
             {
               "type": "image",
-              "path": "media/works/asset_115.jpg",
+              "path": "work/brand/fruit/24.jpg",
               "title": "24"
             }
           ]
@@ -676,135 +676,135 @@ window.WORKS_DATA = {
   "posterSeries": [
     {
       "title": "山水与美",
-      "cover": "media/works/asset_002.gif",
+      "cover": "work/post/beautiful/_2_iteration_1.gif",
       "items": [
         {
           "type": "image",
-          "path": "media/works/asset_002.gif",
+          "path": "work/post/beautiful/_2_iteration_1.gif",
           "title": "_2_iteration_1"
         },
         {
           "type": "image",
-          "path": "media/works/asset_116.gif",
+          "path": "work/post/beautiful/_2_iteration_2.gif",
           "title": "_2_iteration_2"
         },
         {
           "type": "image",
-          "path": "media/works/asset_117.gif",
+          "path": "work/post/beautiful/_2_iteration_4.gif",
           "title": "_2_iteration_4"
         }
       ]
     },
     {
       "title": "无题",
-      "cover": "media/works/asset_118.jpg",
+      "cover": "work/post/non/1 (1).jpg",
       "items": [
         {
           "type": "image",
-          "path": "media/works/asset_118.jpg",
+          "path": "work/post/non/1 (1).jpg",
           "title": "创想集市"
         },
         {
           "type": "image",
-          "path": "media/works/asset_119.png",
+          "path": "work/post/non/1 (1).png",
           "title": "静物"
         },
         {
           "type": "image",
-          "path": "media/works/asset_120.png",
+          "path": "work/post/non/1 (2).png",
           "title": "美容"
         },
         {
           "type": "image",
-          "path": "media/works/asset_121.jpg",
+          "path": "work/post/non/1 (2).jpg",
           "title": "商场促销"
         },
         {
           "type": "image",
-          "path": "media/works/asset_122.png",
+          "path": "work/post/non/1 (3).png",
           "title": "摄影展"
         },
         {
           "type": "image",
-          "path": "media/works/asset_123.png",
+          "path": "work/post/non/1 (4).png",
           "title": "书画展"
         },
         {
           "type": "image",
-          "path": "media/works/asset_124.png",
+          "path": "work/post/non/1 (5).png",
           "title": "塑料 污染"
         },
         {
           "type": "image",
-          "path": "media/works/asset_125.jpg",
+          "path": "work/post/non/1 (3).jpg",
           "title": "音乐节"
         },
         {
           "type": "image",
-          "path": "media/works/asset_126.jpg",
+          "path": "work/post/non/1 (4).jpg",
           "title": "阅读"
         }
       ]
     },
     {
       "title": "栖木",
-      "cover": "media/works/asset_127.jpg",
+      "cover": "work/post/qimu/1.jpg",
       "items": [
         {
           "type": "image",
-          "path": "media/works/asset_127.jpg",
+          "path": "work/post/qimu/1.jpg",
           "title": "1"
         },
         {
           "type": "image",
-          "path": "media/works/asset_128.jpg",
+          "path": "work/post/qimu/2.jpg",
           "title": "2"
         },
         {
           "type": "image",
-          "path": "media/works/asset_129.jpg",
+          "path": "work/post/qimu/3.jpg",
           "title": "3"
         }
       ]
     },
     {
       "title": "节日",
-      "cover": "media/works/asset_130.png",
+      "cover": "work/post/day/1 (1).png",
       "items": [
         {
           "type": "image",
-          "path": "media/works/asset_130.png",
+          "path": "work/post/day/1 (1).png",
           "title": "节日海报 01"
         },
         {
           "type": "image",
-          "path": "media/works/asset_131.png",
+          "path": "work/post/day/1 (2).png",
           "title": "节日海报 02"
         },
         {
           "type": "image",
-          "path": "media/works/asset_132.png",
+          "path": "work/post/day/1 (3).png",
           "title": "节日海报 03"
         }
       ]
     },
     {
       "title": "迷途·红",
-      "cover": "media/works/asset_133.jpg",
+      "cover": "work/post/red/1.jpg",
       "items": [
         {
           "type": "image",
-          "path": "media/works/asset_133.jpg",
+          "path": "work/post/red/1.jpg",
           "title": "1"
         },
         {
           "type": "image",
-          "path": "media/works/asset_134.jpg",
+          "path": "work/post/red/2.jpg",
           "title": "2"
         },
         {
           "type": "image",
-          "path": "media/works/asset_135.jpg",
+          "path": "work/post/red/3.jpg",
           "title": "3"
         }
       ]
@@ -813,134 +813,134 @@ window.WORKS_DATA = {
   "videos": [
     {
       "title": "济南济南",
-      "path": "media/works/asset_136.mp4",
+      "path": "https://kuchi-portfoliovideo.oss-cn-beijing.aliyuncs.com/portfolio/video/jinan.mp4",
       "description": "城市影像短片 / Motion Video"
     },
     {
       "title": "发现更多精彩视频",
-      "path": "media/works/asset_004.mp4",
+      "path": "work/video/1 (2).mp4",
       "description": "短视频内容 / Social Media Video"
     }
   ],
   "identitySections": [
     {
       "title": "标志设计",
-      "cover": "media/works/asset_003.png",
+      "cover": "work/logo-and-fonts/logo/1-23.png",
       "items": [
         {
           "type": "image",
-          "path": "media/works/asset_003.png",
+          "path": "work/logo-and-fonts/logo/1-23.png",
           "title": "1-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_137.png",
+          "path": "work/logo-and-fonts/logo/2-23.png",
           "title": "2-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_138.png",
+          "path": "work/logo-and-fonts/logo/3-23.png",
           "title": "3-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_139.png",
+          "path": "work/logo-and-fonts/logo/4-23.png",
           "title": "4-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_140.png",
+          "path": "work/logo-and-fonts/logo/5-23.png",
           "title": "5-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_141.png",
+          "path": "work/logo-and-fonts/logo/6-23.png",
           "title": "6-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_142.png",
+          "path": "work/logo-and-fonts/logo/7-23.png",
           "title": "7-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_143.png",
+          "path": "work/logo-and-fonts/logo/8-23.png",
           "title": "8-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_144.png",
+          "path": "work/logo-and-fonts/logo/9-23.png",
           "title": "9-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_145.png",
+          "path": "work/logo-and-fonts/logo/10-23.png",
           "title": "10-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_146.png",
+          "path": "work/logo-and-fonts/logo/11-23.png",
           "title": "11-23"
         },
         {
           "type": "image",
-          "path": "media/works/asset_147.png",
+          "path": "work/logo-and-fonts/logo/12-23.png",
           "title": "12-23"
         }
       ]
     },
     {
       "title": "字体设计",
-      "cover": "media/works/asset_148.png",
+      "cover": "work/logo-and-fonts/font/font (1).png",
       "items": [
         {
           "type": "image",
-          "path": "media/works/asset_148.png",
+          "path": "work/logo-and-fonts/font/font (1).png",
           "title": "字体 (1)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_149.png",
+          "path": "work/logo-and-fonts/font/font (2).png",
           "title": "字体 (2)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_150.png",
+          "path": "work/logo-and-fonts/font/font (3).png",
           "title": "字体 (3)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_151.png",
+          "path": "work/logo-and-fonts/font/font (4).png",
           "title": "字体 (4)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_152.png",
+          "path": "work/logo-and-fonts/font/font (5).png",
           "title": "字体 (5)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_153.png",
+          "path": "work/logo-and-fonts/font/font (6).png",
           "title": "字体 (6)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_154.png",
+          "path": "work/logo-and-fonts/font/font (7).png",
           "title": "字体 (7)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_155.png",
+          "path": "work/logo-and-fonts/font/font (8).png",
           "title": "字体 (8)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_156.png",
+          "path": "work/logo-and-fonts/font/font (9).png",
           "title": "字体 (9)"
         },
         {
           "type": "image",
-          "path": "media/works/asset_157.png",
+          "path": "work/logo-and-fonts/font/font (10).png",
           "title": "字体 (10)"
         }
       ]
