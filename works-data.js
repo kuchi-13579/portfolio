@@ -11,7 +11,7 @@ window.WORKS_DATA = {
       "id": "poster",
       "title": "海报设计",
       "href": "poster.html",
-      "cover": "work/post/beautiful/_2_iteration_1.gif",
+      "cover": "work/post/beautiful/iteration-1.gif",
       "description": "按系列与主题组织的海报、动态视觉与平面实验。"
     },
     {
@@ -676,21 +676,21 @@ window.WORKS_DATA = {
   "posterSeries": [
     {
       "title": "山水与美",
-      "cover": "work/post/beautiful/_2_iteration_1.gif",
+      "cover": "work/post/beautiful/iteration-1.gif",
       "items": [
         {
           "type": "image",
-          "path": "work/post/beautiful/_2_iteration_1.gif",
+          "path": "work/post/beautiful/iteration-1.gif",
           "title": "_2_iteration_1"
         },
         {
           "type": "image",
-          "path": "work/post/beautiful/_2_iteration_2.gif",
+          "path": "work/post/beautiful/iteration-2.gif",
           "title": "_2_iteration_2"
         },
         {
           "type": "image",
-          "path": "work/post/beautiful/_2_iteration_4.gif",
+          "path": "work/post/beautiful/iteration-4.gif",
           "title": "_2_iteration_4"
         }
       ]
