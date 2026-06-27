@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>王鼎 | 视觉传达作品集</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="works-data.js" defer></script>
+  <script src="works-render.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="header-identity">
+      <a class="brand-mark" href="index.html" aria-label="王鼎作品集首页">鼎</a>
+      <span>Wang Ding</span>
+    </div>
+    <p class="header-title">Graphic Design Portfolio</p>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="is-active" href="index.html">About me</a>
+      <a href="#resume">Resume</a>
+      <a href="#works">Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portfolio-hero" aria-labelledby="hero-title">
+      <div class="hero-side">
+        <svg class="hero-arrow" viewBox="0 0 120 120" aria-hidden="true">
+          <path d="M20 88H82V26h18v92H8V100h61L13 44l13-13 56 56V26h18v92H20z" />
+        </svg>
+        <ul class="tag-list" aria-label="作品关键词">
+          <li>#Branding</li>
+          <li>#Logo</li>
+          <li>#Poster</li>
+          <li>#AIGC</li>
+          <li>#3D_Motion</li>
+        </ul>
+      </div>
+
+      <div class="hero-poster">
+        <span class="poster-corner poster-corner-left">2026</span>
+        <span class="poster-corner poster-corner-right">DESIGN</span>
+        <h1 class="portfolio-word" id="hero-title" aria-label="PORTFOLIO">
+          <span style="--x: 9%; --floor: -4px; --r: -26deg; --d: 0ms;">P</span>
+          <span style="--x: 19%; --floor: -8px; --r: 18deg; --d: 80ms;">O</span>
+          <span style="--x: 30%; --floor: -2px; --r: -10deg; --d: 150ms;">R</span>
+          <span style="--x: 42%; --floor: -10px; --r: 30deg; --d: 230ms;">T</span>
+          <span style="--x: 53%; --floor: -5px; --r: -20deg; --d: 310ms;">F</span>
+          <span style="--x: 64%; --floor: -9px; --r: 14deg; --d: 390ms;">O</span>
+          <span style="--x: 74%; --floor: -3px; --r: -33deg; --d: 470ms;">L</span>
+          <span style="--x: 83%; --floor: -8px; --r: 8deg; --d: 550ms;">I</span>
+          <span style="--x: 91%; --floor: -6px; --r: -16deg; --d: 630ms;">O</span>
+        </h1>
+      </div>
+    </section>
+
+    <section class="tab-strip" aria-label="页面分区">
+      <a class="is-active" href="#about">About me</a>
+      <a href="#resume">Resume</a>
+      <a href="#works">Work</a>
+    </section>
+
+    <section class="about-layout" id="about" aria-label="About me">
+      <figure class="portrait-card">
+        <img src="assets/images/portrait.png" alt="王鼎黑白肖像">
+      </figure>
+
+      <div class="profile-copy">
+        <p>Hello,</p>
+        <h2>I am<br>Wang Ding</h2>
+        <span aria-hidden="true"></span>
+        <small>Visual communication and media design / Graphic design portfolio</small>
+      </div>
+    </section>
+
+    <section class="resume-grid" id="resume" aria-label="简历信息">
+      <div class="resume-column skills-section" aria-labelledby="skills-title">
+        <div class="panel-heading">
+          <h2 id="skills-title">专业技能</h2>
+          <span aria-hidden="true">⌄</span>
+        </div>
+        <p class="expertise-copy">品牌识别、包装、海报、版式、社交媒体物料、3D 与动态视觉</p>
+        <div class="skills-card">
+          <figure class="skill-photo">
+            <img src="assets/images/portrait-blur-poster.png" alt="">
+          </figure>
+        <ul class="skill-list">
+          <li class="skill-item" style="--level: 50%;">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#001E36"/><text x="24" y="31" text-anchor="middle">Ps</text></svg>
+            <div class="skill-meter">
+              <div class="skill-line">
+                <span>PS</span>
+                <em>50%</em>
+              </div>
+              <div class="skill-track" aria-hidden="true"><span></span></div>
+            </div>
+          </li>
+          <li class="skill-item" style="--level: 70%;">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#300000"/><text x="24" y="31" text-anchor="middle">Ai</text></svg>
+            <div class="skill-meter">
+              <div class="skill-line">
+                <span>AI</span>
+                <em>70%</em>
+              </div>
+              <div class="skill-track" aria-hidden="true"><span></span></div>
+            </div>
+          </li>
+          <li class="skill-item" style="--level: 30%;">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#00005B"/><text x="24" y="31" text-anchor="middle">Ae</text></svg>
+            <div class="skill-meter">
+              <div class="skill-line">
+                <span>AE</span>
+                <em>30%</em>
+              </div>
+              <div class="skill-track" aria-hidden="true"><span></span></div>
+            </div>
+          </li>
+          <li class="skill-item" style="--level: 60%;">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#151515"/><path d="M24 8l3.8 10.2L38 22l-10.2 3.8L24 36l-3.8-10.2L10 22l10.2-3.8L24 8z"/><text x="24" y="43" text-anchor="middle">AI</text></svg>
+            <div class="skill-meter">
+              <div class="skill-line">
+                <span>AIGC</span>
+                <em>60%</em>
+              </div>
+              <div class="skill-track" aria-hidden="true"><span></span></div>
+            </div>
+          </li>
+          <li class="skill-item" style="--level: 30%;">
+              <img class="skill-icon skill-icon-blender" src="assets/images/Blender.png" alt="" aria-hidden="true">
+            <div class="skill-meter">
+              <div class="skill-line">
+                <span>Blender</span>
+                <em>30%</em>
+              </div>
+              <div class="skill-track" aria-hidden="true"><span></span></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      </div>
+
+      <div class="resume-column">
+        <div class="panel-heading">
+          <h2>教育背景</h2>
+          <span aria-hidden="true">⌄</span>
+        </div>
+        <article class="education-card dark-card">
+          <strong>2024-2027</strong>
+          <p>齐鲁工业大学</p>
+          <small>视觉传达与媒体设计 / 硕士</small>
+        </article>
+        <article class="education-card profile-card">
+          <strong>PROFILE</strong>
+          <p>个人档案</p>
+          <dl class="profile-card-list" aria-label="个人档案信息">
+            <div>
+              <dt>生日</dt>
+              <dd>2002.07</dd>
+            </div>
+            <div>
+              <dt>电话</dt>
+              <dd>16652204135</dd>
+            </div>
+            <div>
+              <dt>邮箱</dt>
+              <dd>16652204135@163.com</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="honors-section" aria-labelledby="honors-title">
+      <div class="section-heading">
+        <p class="section-index">01</p>
+        <h2 id="honors-title">荣誉奖项</h2>
+      </div>
+      <ul class="honor-list">
+        <li><span>中国好创意国赛</span><strong>一等奖</strong></li>
+        <li><span>未来设计师省赛</span><strong>二等奖</strong></li>
+        <li><span>米兰设计周省赛</span><strong>二等奖</strong></li>
+        <li><span>华韵奖省赛</span><strong>一等奖</strong></li>
+      </ul>
+    </section>
+
+    <section class="work-gateway" id="works" aria-labelledby="works-title">
+      <div class="section-heading">
+        <p class="section-index">02</p>
+        <h2 id="works-title">作品展示</h2>
+      </div>
+
+      <div class="cover-grid" id="homeWorkGrid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Wang Ding Portfolio</span>
+    <span>Wang Ding / 2026</span>
+  </footer>
+</body>
+</html>
